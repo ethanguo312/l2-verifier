@@ -20,7 +20,7 @@
 ### 本机安装（macOS / Linux · `.agents/skills` + Magpie）
 
 ```sh
-git clone https://github.com/gengu312/l2-verifier.git
+git clone https://github.com/ethanguo312/l2-verifier.git
 mkdir -p "$HOME/.agents/skills"
 ln -s "$(pwd)/l2-verifier/skills/l2-verifier" "$HOME/.agents/skills/l2-verifier"
 ```
